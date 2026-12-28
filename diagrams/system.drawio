@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="-2SDwfYiPrJLzGbVplif">
+    <mxGraphModel dx="687" dy="458" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="252.5" width="140" x="530" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="222.5" width="160" x="280" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-19" edge="1" parent="1" source="Vxx2b64O7xmZBDoxNg_r-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Vxx2b64O7xmZBDoxNg_r-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Браузер (клиент)&lt;br&gt;Студент, преподаватель, администратор" vertex="1">
+          <mxGeometry height="75" width="130" x="90" y="233.75" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;API и Приложение&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="292.5" y="157.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="HTTP запросы" vertex="1">
+          <mxGeometry height="30" width="60" x="220" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-14" edge="1" parent="1" source="Vxx2b64O7xmZBDoxNg_r-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Vxx2b64O7xmZBDoxNg_r-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-26" edge="1" parent="1" source="Vxx2b64O7xmZBDoxNg_r-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.004;entryY=0.289;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryPerimeter=0;" target="Vxx2b64O7xmZBDoxNg_r-25">
+          <mxGeometry relative="1" x="0.3024" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Middleware&lt;/div&gt;&lt;div&gt;session.user_id&lt;/div&gt;&lt;div&gt;(Нет проверки прав)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="297.5" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-28" edge="1" parent="1" source="Vxx2b64O7xmZBDoxNg_r-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.01;entryY=0.689;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryPerimeter=0;" target="Vxx2b64O7xmZBDoxNg_r-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;(чтение отчета, изменение оценки, загрузка файлов)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="297.5" y="297.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Данные и сервисы" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="152.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="База отчетов" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="202.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Файлы" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="252.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Журнал событий" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="302.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Резервные копии" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="357.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="SQL" vertex="1">
+          <mxGeometry height="30" width="60" x="470" y="182.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="События" vertex="1">
+          <mxGeometry height="30" width="60" x="460" y="327.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-34" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="400" as="sourcePoint" />
+            <mxPoint x="250" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Граница доверия" vertex="1">
+          <mxGeometry height="30" width="120" x="190" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-37" edge="1" parent="1" source="Vxx2b64O7xmZBDoxNg_r-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.007;entryY=0.475;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Vxx2b64O7xmZBDoxNg_r-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Vxx2b64O7xmZBDoxNg_r-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Файлы" vertex="1">
+          <mxGeometry height="30" width="60" x="480" y="233.75" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
